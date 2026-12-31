@@ -1,0 +1,27 @@
+{
+ "labels": [
+  "enquiry",
+  "price",
+  "order",
+  "payment",
+  "status",
+  "problem",
+  "later",
+  "not_interested",
+  "chat"
+ ],
+ "threshold": 0.91,
+ "base": "intfloat/multilingual-e5-small",
+ "pad_id": 1,
+ "unk_id": 3,
+ "pad_token": "<pad>",
+ "scores": {
+  "dev": {
+   "accuracy": 0.93,
+   "macro_f1": 0.9317,
+   "real": 0.8367,
+   "moved": 0.767,
+   "right_when_moved": 0.9317
+  }
+ }
+}
